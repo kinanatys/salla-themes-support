@@ -1,4 +1,4 @@
-# Writes the support pages and the 512px icons for Riwaq, Khulasa and Mufassal.
+# Writes the support pages and the 512px icons for Iwan, Khulasa and Mufassal.
 import base64, pathlib, re
 R = pathlib.Path(__file__).resolve().parent; B = R.parent
 WA, WAT, MAIL = 'https://wa.me/966580745586', '+966 58 074 5586', 'kinanatys@gmail.com'
@@ -9,7 +9,7 @@ CTA = ('دعوة الشراء الأخيرة', 'تذكير بالمنتج وزر
 USES = ('طرق الاستخدام', 'حتى أربعة استخدامات، لكل منها عنوان وشرح وصورة، وحتى أربع خطوات.', 'Ways to use it', 'Up to four uses, each with a title, text and photo, and up to four steps.')
 BAR = ('شريط الشراء في الجوال', 'شريط ثابت أسفل شاشة الجوال فيه السعر وزر السلة. يمكن إظهار اختيار الكمية فيه.', 'Phone buy bar', 'A bar fixed to the bottom of the phone screen, with the price and cart button. You can show a quantity picker in it.')
 T = {
- 'riwaq': dict(ar='رواق', en='Riwaq', font='Riwaq Amiri', c=('#081747', '#C6A15B', '#F3ECDF', '#FBF8F2', '#6f5524'), buy=('بطاقة الشراء', 'buy card', 'بطاقة الشراء'),
+ 'iwan': dict(ar='إيوان', en='Iwan', font='Iwan Amiri', c=('#081747', '#C6A15B', '#F3ECDF', '#FBF8F2', '#6f5524'), buy=('بطاقة الشراء', 'buy card', 'بطاقة الشراء'),
   tpl=('الأول كحلي وذهبي للعطور والعناية، والثاني عنابي ووردي للهدايا.', 'One is navy and gold, for perfume and care. The other is burgundy and rose, for gifts.'), hero=('الواجهة', 'hero'),
   s=[('الواجهة', 'صورة المنتج داخل قوس، ومعها السعر وزر السلة وحتى أربع مزايا قصيرة.', 'Hero', 'The product photo in an arch, with the price, cart button and up to four short points.'),
    ('الوعد', 'حتى ست كلمات تلخص وعد متجرك، وتحتها نص قصير.', 'Promise', 'Up to six words that sum up your store’s promise, with a short text below.'), USES,
