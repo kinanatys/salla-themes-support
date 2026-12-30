@@ -1,10 +1,10 @@
-# Writes the support page and icon for Sabika only. The other themes come from build.py and are not touched.
+# Writes the support page and icon for Eyar Dhahab only. The other themes come from build.py and are not touched.
 import json, pathlib, shutil, sys
 from playwright.sync_api import sync_playwright
 from build import CSS, CTA, FAQ, REV, page
 
-R = pathlib.Path(__file__).resolve().parent; B = R.parent; SRC = B / 'mithqal-salla'; O = R / 'sabika'
-D = dict(ar='سبيكة', en='Sabika', c=('#2F3B3A', '#E0B040', '#DFE7E5', '#F3F6F5', '#74540B'),
+R = pathlib.Path(__file__).resolve().parent; B = R.parent; SRC = B / 'mithqal-salla'; O = R / 'eyar'
+D = dict(ar='عيار الذهب', en='Eyar Dhahab', c=('#2F3B3A', '#E0B040', '#DFE7E5', '#F3F6F5', '#74540B'),
   hero=('الواجهة والعيار والوزن', 'hero'), buy=('صندوق الشراء', 'buy box (صندوق الشراء)'),
   tpl=('الأول للمشغولات مثل الخواتم والأساور، والثاني للسبائك.', 'One is for jewellery, such as rings and bracelets. The other is for bars.'),
   s=[('الواجهة والعيار والوزن', 'صورة القطعة مع العنوان والعيار والدمغة والوزن والسعر وزر السلة.', 'Hero, karat and weight', 'The photo of the piece, with the heading, karat, hallmark, weight, price and cart button.'),
@@ -32,7 +32,7 @@ def once(s, a, b):
     return s.replace(a, b)
 
 def html(ar):
-    i = 0 if ar else 1; s = page('sabika', D, ar)
+    i = 0 if ar else 1; s = page('eyar', D, ar)
     write = '<li><h3>' + ('اكتب نصوصك' if ar else 'Write your text')
     s = once(s, write, '<li><h3>%s</h3><p>%s</p></li>\n' % STEP[i] + write)
     end = '</div></section>\n<section id="contact">'
